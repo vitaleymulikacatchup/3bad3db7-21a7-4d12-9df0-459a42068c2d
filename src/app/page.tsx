@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
@@ -8,7 +8,7 @@ import TagAbout from '@/components/sections/about/TagAbout';
 import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
 import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FooterSocial from '@/components/sections/footer/FooterSocial';
-import { Coffee, Star, MessageCircle, MapPin, Instagram, Facebook, Twitter } from "lucide-react";
+import { Coffee, Star, MessageCircle, MapPin } from "lucide-react";
 
 export default function Home() {
   return (
@@ -115,7 +115,6 @@ export default function Home() {
               role: "Marketing Director",
               company: "Local Business",
               rating: 5,
-              testimonial: "The best coffee experience in the city! The attention to detail and quality of beans is unmatched. Every visit feels special.",
               imageSrc: "https://images.pexels.com/photos/3801426/pexels-photo-3801426.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
               imageAlt: "Sarah Johnson enjoying coffee"
             },
@@ -125,7 +124,6 @@ export default function Home() {
               role: "Software Engineer",
               company: "Tech Startup",
               rating: 5,
-              testimonial: "Perfect spot for morning meetings. Great coffee, cozy atmosphere, and friendly staff. Highly recommended!",
               imageSrc: "https://images.pexels.com/photos/3183186/pexels-photo-3183186.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
               imageAlt: "Michael Chen with coffee"
             },
@@ -135,7 +133,6 @@ export default function Home() {
               role: "Freelance Designer",
               company: "Creative Agency",
               rating: 5,
-              testimonial: "Amazing latte art and exceptional flavor profiles. This place truly understands the craft of coffee making.",
               imageSrc: "https://images.pexels.com/photos/3801426/pexels-photo-3801426.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
               imageAlt: "Emily Rodriguez enjoying her coffee"
             },
@@ -145,7 +142,6 @@ export default function Home() {
               role: "Business Owner",
               company: "Local Restaurant",
               rating: 5,
-              testimonial: "Consistent quality and excellent service. My go-to place for both quick coffee runs and business discussions.",
               imageSrc: "https://images.pexels.com/photos/926390/pexels-photo-926390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
               imageAlt: "David Thompson with his coffee"
             }
@@ -197,23 +193,6 @@ export default function Home() {
                 { label: "Hours", href: "contact" },
                 { label: "Contact", href: "contact" }
               ]
-            }
-          ]}
-          socialLinks={[
-            {
-              icon: "Instagram",
-              href: "https://instagram.com/cafeartisan",
-              ariaLabel: "Follow us on Instagram"
-            },
-            {
-              icon: "Facebook",
-              href: "https://facebook.com/cafeartisan",
-              ariaLabel: "Like us on Facebook"
-            },
-            {
-              icon: "Twitter",
-              href: "https://twitter.com/cafeartisan",
-              ariaLabel: "Follow us on Twitter"
             }
           ]}
         />
