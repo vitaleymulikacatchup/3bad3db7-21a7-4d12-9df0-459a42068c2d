@@ -10,6 +10,54 @@ import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FooterSocial from '@/components/sections/footer/FooterSocial';
 import { Coffee, Star, MessageCircle, MapPin } from "lucide-react";
 
+const assetMap = [
+  {
+    id: "hero-coffee",
+    url: "https://images.pexels.com/photos/5198144/pexels-photo-5198144.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    alt: "Coffee shop interior with warm lighting"
+  },
+  {
+    id: "espresso-cup",
+    url: "https://images.pexels.com/photos/851555/pexels-photo-851555.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    alt: "Signature espresso in ceramic cup"
+  },
+  {
+    id: "latte-art",
+    url: "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    alt: "Artisan latte with beautiful latte art"
+  },
+  {
+    id: "cappuccino",
+    url: "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    alt: "Classic cappuccino with perfect foam"
+  },
+  {
+    id: "customer-sarah",
+    url: "https://images.pexels.com/photos/3801426/pexels-photo-3801426.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    alt: "Sarah Johnson enjoying coffee"
+  },
+  {
+    id: "customer-michael",
+    url: "https://images.pexels.com/photos/3183186/pexels-photo-3183186.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    alt: "Michael Chen with coffee"
+  },
+  {
+    id: "customer-emily",
+    url: "https://images.pexels.com/photos/3801426/pexels-photo-3801426.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    alt: "Emily Rodriguez enjoying her coffee"
+  },
+  {
+    id: "customer-david",
+    url: "https://images.pexels.com/photos/926390/pexels-photo-926390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    alt: "David Thompson with his coffee"
+  },
+  {
+    id: "coffee-beans",
+    url: "https://images.pexels.com/photos/773958/pexels-photo-773958.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    alt: "Coffee beans background"
+  }
+];
+
 export default function Home() {
   return (
     <ThemeProvider
@@ -57,8 +105,8 @@ export default function Home() {
               href: "contact"
             }
           ]}
-          imageSrc="https://images.pexels.com/photos/5198144/pexels-photo-5198144.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-          imageAlt="Coffee shop interior with warm lighting"
+          imageSrc={assetMap.find(a => a.id === "hero-coffee")?.url}
+          imageAlt={assetMap.find(a => a.id === "hero-coffee")?.alt || "Coffee shop interior with warm lighting"}
           imagePosition="right"
         />
       </div>
@@ -74,22 +122,22 @@ export default function Home() {
               id: "1",
               name: "Signature Espresso",
               price: "$4.50",
-              imageSrc: "https://images.pexels.com/photos/851555/pexels-photo-851555.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              imageAlt: "Signature espresso in ceramic cup"
+              imageSrc: assetMap.find(a => a.id === "espresso-cup")?.url || "",
+              imageAlt: assetMap.find(a => a.id === "espresso-cup")?.alt || "Signature espresso in ceramic cup"
             },
             {
               id: "2",
               name: "Artisan Latte",
               price: "$5.75",
-              imageSrc: "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              imageAlt: "Artisan latte with beautiful latte art"
+              imageSrc: assetMap.find(a => a.id === "latte-art")?.url || "",
+              imageAlt: assetMap.find(a => a.id === "latte-art")?.alt || "Artisan latte with beautiful latte art"
             },
             {
               id: "3",
               name: "Classic Cappuccino",
               price: "$5.25",
-              imageSrc: "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              imageAlt: "Classic cappuccino with perfect foam"
+              imageSrc: assetMap.find(a => a.id === "cappuccino")?.url || "",
+              imageAlt: assetMap.find(a => a.id === "cappuccino")?.alt || "Classic cappuccino with perfect foam"
             }
           ]}
         />
@@ -115,8 +163,8 @@ export default function Home() {
               role: "Marketing Director",
               company: "Local Business",
               rating: 5,
-              imageSrc: "https://images.pexels.com/photos/3801426/pexels-photo-3801426.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              imageAlt: "Sarah Johnson enjoying coffee"
+              imageSrc: assetMap.find(a => a.id === "customer-sarah")?.url || "",
+              imageAlt: assetMap.find(a => a.id === "customer-sarah")?.alt || "Sarah Johnson enjoying coffee"
             },
             {
               id: "2",
@@ -124,8 +172,8 @@ export default function Home() {
               role: "Software Engineer",
               company: "Tech Startup",
               rating: 5,
-              imageSrc: "https://images.pexels.com/photos/3183186/pexels-photo-3183186.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              imageAlt: "Michael Chen with coffee"
+              imageSrc: assetMap.find(a => a.id === "customer-michael")?.url || "",
+              imageAlt: assetMap.find(a => a.id === "customer-michael")?.alt || "Michael Chen with coffee"
             },
             {
               id: "3",
@@ -133,8 +181,8 @@ export default function Home() {
               role: "Freelance Designer",
               company: "Creative Agency",
               rating: 5,
-              imageSrc: "https://images.pexels.com/photos/3801426/pexels-photo-3801426.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              imageAlt: "Emily Rodriguez enjoying her coffee"
+              imageSrc: assetMap.find(a => a.id === "customer-emily")?.url || "",
+              imageAlt: assetMap.find(a => a.id === "customer-emily")?.alt || "Emily Rodriguez enjoying her coffee"
             },
             {
               id: "4",
@@ -142,8 +190,8 @@ export default function Home() {
               role: "Business Owner",
               company: "Local Restaurant",
               rating: 5,
-              imageSrc: "https://images.pexels.com/photos/926390/pexels-photo-926390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-              imageAlt: "David Thompson with his coffee"
+              imageSrc: assetMap.find(a => a.id === "customer-david")?.url || "",
+              imageAlt: assetMap.find(a => a.id === "customer-david")?.alt || "David Thompson with his coffee"
             }
           ]}
         />
@@ -155,8 +203,8 @@ export default function Home() {
           title="Join Our Coffee Community"
           description="Stay updated with our latest blends, brewing tips, and special offers. Be the first to know about our seasonal favorites and exclusive events."
           tagIcon={MapPin}
-          imageSrc="https://images.pexels.com/photos/773958/pexels-photo-773958.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-          imageAlt="Coffee beans background"
+          imageSrc={assetMap.find(a => a.id === "coffee-beans")?.url}
+          imageAlt={assetMap.find(a => a.id === "coffee-beans")?.alt || "Coffee beans background"}
           mediaPosition="right"
           inputPlaceholder="Enter your email"
           buttonText="Subscribe"

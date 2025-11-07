@@ -4,13 +4,13 @@
   /* Base units */
   /* --vw is set by ThemeProvider */
 
-  --background: #f8fcff;;
-  --card: #ffffff;;
-  --foreground: #00101f;;
-  --primary-cta: #409fff;;
-  --secondary-cta: #ffffff;;
-  --accent: #7cbdff;;
-  --background-accent: #409fff;;
+  --background: #1a0d2e;;
+  --card: #2d1b47;;
+  --foreground: #f0e6ff;;
+  --primary-cta: #c89bff;;
+  --secondary-cta: #0b0717;;
+  --accent: #d4a3ff;;
+  --background-accent: #65417c;;
 
   /* text sizing - set by ThemeProvider */
   /* --text-2xs: clamp(0.465rem, 0.62vw, 0.62rem);
